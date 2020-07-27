@@ -15,4 +15,4 @@ Motivation:
 The majority of the code is however copyrighted under the permissive **ZLIB open source license**, which only requires that the copyright notice stays in source code distributions and nobody lies about who wrote the code. This would be difficult to enforce using the public domain license when not explicitly stated in the terms.
 
 Motivation:
-* The library has an ability to be legally represented for the sake of all its users. Without having any copyright claim at all, it would be difficult to punish scammers for lying about having made the library in order to sell it to unaware buyers. Most forms for copyright complaints still require a copyright owner in order to be filed.
+* The library has an ability to be legally represented for the sake of all its users. Without having any copyright claim at all, it would be difficult to punish scammers for lying about having made the library in order to sell it to unaware buyers. Most forms for copyright complaints still require a copyright owner in order to be filed, because the laws are written for big corporations.
