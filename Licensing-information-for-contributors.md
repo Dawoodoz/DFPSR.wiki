@@ -4,7 +4,7 @@ The following is an explanation to how licensing will be done and is not a licen
 As I interpret the ZLIB open source license, being non-revocable is implied, but not explicitly stated. The ideal solution would be to write a new license, but having it approved as open source for the many services would take time, so I use a combination of two terms (ZLIB and public domain) for different modules.
 
 ## Received contributions are public domain
-To prevent anyone from **pulling back contributions** using a copyright claim, all significant contributions to this project not made by the main contributor (David Piuva) must be licensed as **public domain** using a separate license. ([unlicense.org](https://unlicense.org)) Tiny contributions can have the name added below the copyright line in the ZLIB license, so that it's published by the main contributor (only for small patches and such, not whole algorithms).
+To prevent anyone from **pulling back contributions** using a copyright claim, all significant contributions to this project not made by the main contributor (David Piuva) must be licensed as **public domain** using a separate license with your names. ([unlicense.org](https://unlicense.org)) Tiny contributions can have the name added below the copyright line in the ZLIB license, so that it's published by the main contributor (only for small patches and such, not whole algorithms).
 
 Motivation:
 * Users of the library are guaranteed that the library is **non-revocable**. Otherwise any contributor could use extortion or ban certain countries from using the library. Open source should be free for everyone.
