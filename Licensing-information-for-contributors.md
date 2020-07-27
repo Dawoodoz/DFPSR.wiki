@@ -1,7 +1,7 @@
 # Licensing information for contributors
 The following is an explanation to how licensing will be done and is not a license on its own, so it does not require any formal language. This will instead be enforced by rejecting any pull-requests in violation of the project's license practices.
 
-As I interpret the ZLIB open source license, being non-revocable is implied, but not explicitly stated. The ideal solution would be to write a new license, but having it approved as open source for the many services would take time, so I use a combination of two terms (ZLIB and public domain) for different modules.
+As I interpret the ZLIB open source license, being non-revocable is implied, but not explicitly stated. The ideal solution would be to write a new license which both makes fraud more difficult and is non-revocable, but having it approved as open source for the many services would take time, so I use a combination of two terms (ZLIB and public domain) for different modules.
 
 ## Received contributions are public domain
 To prevent anyone from **pulling back contributions** using a copyright claim, all significant contributions to this project not made by the main contributor (David Piuva) must be licensed as **public domain** using a separate license with your names. ([unlicense.org](https://unlicense.org)) Tiny contributions can have the name added below the copyright line in the ZLIB license, so that it's published by the main contributor (only for small patches and such, not whole algorithms).
