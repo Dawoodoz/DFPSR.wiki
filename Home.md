@@ -4,4 +4,4 @@ The "master" branch is the main target for pull requests during active developme
 
 Do not use the "experimental" branch, because it may have untested code pushed from an Android tablet during code inspection, and is often force pushed to erase failed prototypes. Only used to synchronize code between test computers and have a cloud backup.
 
-See the "dfpsr/Doc" documentation folder in the repository for information about using the library.
+See the "DFPSR/Doc" documentation folder in the repository for information about using the library.
